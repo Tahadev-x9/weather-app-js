@@ -15,8 +15,9 @@ TAHA DEV FD
 - ☁️ Show weather condition
 - 💧 Display humidity level
 - 💨 Show wind speed
-- ⌨️ Search using the Enter key or Search button
-- 📱 Responsive design for all devices
+- ⌨️ Search using the Enter key or Search butto
+- Better ui and login activation system
+- vices of local ui 
 - ⚡ Fast weather data fetching using asynchronous JavaScript
 
 ---
