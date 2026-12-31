@@ -54,7 +54,7 @@ const API_KEY = "YOUR_API_KEY";
 - Responsive web design
 - Basic api functions
 - All fucntion of java script 
-
+- Better quality control and better management.. 
 ---
 
  ## 🌦️ How Weather API Works
